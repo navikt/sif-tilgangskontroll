@@ -1,7 +1,7 @@
 
 plugins {
     kotlin("jvm")
-    id("com.expediagroup.graphql") version "11.0.0"
+    id("com.expediagroup.graphql") version "11.1.0"
 }
 
 val kotlinVersion: String by rootProject.extra
